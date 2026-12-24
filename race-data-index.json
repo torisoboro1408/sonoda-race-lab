@@ -1,0 +1,12 @@
+{
+  "encoding": "gzip+base64",
+  "library_version": 10,
+  "updated": "2026-12-24",
+  "parts": [
+    "data/v10/part-000.txt",
+    "data/v10/part-001.txt",
+    "data/v10/part-002.txt",
+    "data/v10/part-003.txt"
+  ],
+  "sha256": "684bf2d0a76c22a4f6bf682227c31d1c4f445f6d85c14e7ee160ba09e538fae6"
+}
