@@ -1,13 +1,13 @@
 {
   "encoding": "gzip+base64",
-  "library_version": 11,
+  "library_version": 12,
   "updated": "2026-12-29",
   "parts": [
-    "data/v11/part-000.txt",
-    "data/v11/part-001.txt",
-    "data/v11/part-002.txt",
-    "data/v11/part-003.txt",
-    "data/v11/part-004.txt"
+    "data/v12/part-000.txt",
+    "data/v12/part-001.txt",
+    "data/v12/part-002.txt",
+    "data/v12/part-003.txt",
+    "data/v12/part-004.txt"
   ],
-  "sha256": "1e790cc123c9835ccd3755e779bddb28a20581c6e8a7f40d8ed814c07d1c60a5"
+  "sha256": "18cbd59a1f90186418a8bddddccf2dcbc7dc9fb4d780b71a5ff3cc2c9e5f9fa1"
 }
