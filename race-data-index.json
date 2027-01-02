@@ -1,17 +1,1 @@
-{
-  "encoding": "gzip+base64",
-  "library_version": 17,
-  "updated": "2027-01-02",
-  "parts": [
-    "data/v17/part-000.txt",
-    "data/v17/part-001.txt",
-    "data/v17/part-002.txt",
-    "data/v17/part-003.txt",
-    "data/v17/part-004.txt",
-    "data/v17/part-005.txt",
-    "data/v17/part-006.txt",
-    "data/v17/part-007.txt",
-    "data/v17/part-008.txt"
-  ],
-  "sha256": "bf69fe5a0d458bcffe792b533c96c5344dce2c1c5a34991f8af3b480b9ed6b04"
-}
+{"encoding":"gzip+base64","library_version":18,"updated":"2027-01-02","parts":["data/v18/part-000.txt","data/v18/part-001.txt","data/v18/part-002.txt","data/v18/part-003.txt","data/v18/part-004.txt","data/v18/part-005.txt","data/v18/part-006.txt","data/v18/part-007.txt","data/v18/part-008.txt","data/v18/part-009.txt"],"sha256":"4dafe6f113237e65484f9bb290542574d3980ee1ee659a2fa2d6e5942e17bd02"}
